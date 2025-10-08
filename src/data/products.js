@@ -1,0 +1,83 @@
+// src/data/products.js
+
+export const categories = [
+    { id: 'all', name: 'ทั้งหมด' },
+    { id: 'electronics', name: 'อิเล็กทรอนิกส์' },
+    { id: 'clothing', name: 'เสื้อผ้า' },
+    { id: 'books', name: 'หนังสือ' }
+];
+
+export const products = [
+    {
+        id: 1,
+        name: 'iPhone 15 Pro',
+        category: 'electronics',
+        price: 45900,
+        originalPrice: 49900,
+        discount: 8,
+        image: 'https://placehold.co/300x300/007bff/ffffff?text=iPhone+15',
+        description: 'สมาร์ทโฟนล่าสุดจาก Apple',
+        inStock: true,
+        rating: 4.8
+    },
+    {
+        id: 2,
+        name: 'เสื้อยืดผ้าฝ้าย',
+        category: 'clothing',
+        price: 299,
+        originalPrice: 350,
+        discount: 15,
+        image: 'https://placehold.co/300x300/ffc107/000000?text=T-Shirt',
+        description: 'เสื้อยืดผ้าฝ้าย 100% นุ่มสบาย',
+        inStock: true,
+        rating: 4.2
+    },
+    {
+        id: 3,
+        name: 'หนังสือ React.js Guide',
+        category: 'books',
+        price: 650,
+        originalPrice: 650,
+        discount: 0,
+        image: 'https://placehold.co/300x300/17a2b8/ffffff?text=React+Book',
+        description: 'คู่มือเรียนรู้ React.js ฉบับสมบูรณ์',
+        inStock: false,
+        rating: 4.7
+    },
+    {
+        id: 4,
+        name: 'Samsung Galaxy S23',
+        category: 'electronics',
+        price: 37900,
+        originalPrice: 39900,
+        discount: 5,
+        image: 'https://placehold.co/300x300/28a745/ffffff?text=Galaxy+S23',
+        description: 'สมาร์ทโฟนยอดนิยมจาก Samsung',
+        inStock: true,
+        rating: 4.5
+    },
+    {
+        id: 5,
+        name: 'กางเกงยีนส์',
+        category: 'clothing',
+        price: 1200,
+        originalPrice: 1500,
+        discount: 20,
+        image: 'https://placehold.co/300x300/6f42c1/ffffff?text=Jeans',
+        description: 'กางเกงยีนส์ใส่สบายทุกวัน',
+        inStock: true,
+        rating: 4.0
+    },
+    {
+        id: 6,
+        name: 'หนังสือ JavaScript Pro',
+        category: 'books',
+        price: 780,
+        originalPrice: 800,
+        discount: 2,
+        image: 'https://placehold.co/300x300/d63384/ffffff?text=JS+Book',
+        description: 'เรียนรู้ JavaScript อย่างมืออาชีพ',
+        inStock: true,
+        rating: 4.6
+    }
+];
